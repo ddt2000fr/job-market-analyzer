@@ -9,7 +9,7 @@ I decided to start with a rather small corpus with a very clear structure, becau
 ## Setup
 - **Environment:** Python virtual environment (`.venv`) on macOS
 - **Core Dependencies:** `scikit-learn`, `numpy`, `ollama`
-Tou can run the main scripts in the command line, with :
+You can run the main scripts in the command line, with :
 `python load_corpus.py` 
 `python baseline_search.py "your term"`
 `python llm_check.py`
