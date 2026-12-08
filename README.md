@@ -1,14 +1,24 @@
-# Project Title
-A short description of what this project does and which dataset it uses.
+# Job Market Analyzer Chatbot
+In this project, we aim to create a chatbot that selects job ads whose required skills match a user's uploaded CV.
+
 ## Corpus 
-- **Source:** Hugging Face / Kaggle
-- **Size:** Number of documents
-- **Why:** 
+- **Source:** job-descriptions by jacob-hugging-face https://huggingface.co/datasets/jacob-hugging-face/job-descriptions
+- **Size:** 853
+- **Why:** This csv corpus contains four columns : `company_name`, `job_description`, `position_title`, `description_length`.
+I decided to start with a rather small corpus with a very clear structure, because in case of potential errors it would be easier to analyze. Then I may reproduce the experiment on a bigger corpus.  
 ## Setup
-Description
+- **Environment:** Python virtual environment (`.venv`) on macOS
+- **Core Dependencies:** `scikit-learn`, `numpy`, `ollama`
+Tou can run the main scripts in the command line, with :
+`python load_corpus.py` 
+`python baseline_search.py "your term"`
+`python llm_check.py`
+
 ## Week 1 Progress
 
+This week, I set up a virtual environment where I installed `scikit-learn`, `numpy` and `ollama`. I also chose the corpus for my project : I decided to start with a small corpus of 853 texts with the idea that I may extend it later, once I succeed with this one. While doing the exercices, I had a difficulty with sorting job ads in the `baseline_search` script. To be more exact, I didn't know how to sort them elegantly, but then I found `argsort()` function in the numpy module.
 
+Otherwise, I didn't encounter any problems. As for LLMs, I already have experience querying models from the ollama family during my internship.
 
 
 
